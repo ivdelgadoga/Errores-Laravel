@@ -1,0 +1,3 @@
+Error driver Oracle
+
+composer require yajra/laravel-oci8:^13
